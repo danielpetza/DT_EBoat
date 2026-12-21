@@ -16,7 +16,7 @@ E-boat/
 ├── requirements.txt         # Dipendenze Python del progetto
 ├── .gitignore               # Esclude .streamlit/secrets.toml, cache e ambienti virtuali
 └── .streamlit/
-    └── secrets.toml         # Credenziali GitHub locali (NON versionare)
+    └── secrets.toml         # Credenziali GitHub locali
 ```
 
 ---
