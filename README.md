@@ -1,8 +1,6 @@
-# E-boat — Digital Twin Imbarcazione
+# E-boat - Digital Twin Imbarcazione
 
 Modulo Python autonomo per la gestione lato armatore di un'imbarcazione elettrica integrata in una microgrid portuale. Permette di definire e validare richieste di ricarica/B2G, negoziare le finestre di uscita proposte dal porto (*Trip Advisor*) e verificare fisicamente gli schedule ricevuti tramite dashboard Streamlit o riga di comando.
-
-> **Nota:** questo file descrive installazione, configurazione e utilizzo operativo. Per le scelte architetturali, i vincoli modellistici, l'integrazione con `Smart_Port` e i limiti del prototipo fare riferimento alla Relazione Tecnica di Progetto (`<nome_documento_tecnico>`).
 
 ---
 
