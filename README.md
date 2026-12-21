@@ -116,7 +116,7 @@ La dashboard segue una logica **single-boat** (una sola imbarcazione attiva alla
 python negotiate_trip.py [requests] [schedule] [-o OUTPUT] [--auto] [--max-shift ORE] [--min-saving EUR]
 
 # Modalità interattiva (scelta manuale del rank da terminale)
-python negotiate_trip.py port_requests_<barca>.json_<barca> port_schedule.json -o port_requests_negotiated.json
+python negotiate_trip.py port_requests_<barca>.json_<barca> port_schedule.json -o port_requests_negotiated_<barca>.json
 
 # Modalità automatica con policy locale personalizzata
 python negotiate_trip.py port_requests_<barca>.json port_schedule_<barca>.json --auto --max-shift 1.5 --min-saving 0.10
@@ -124,9 +124,9 @@ python negotiate_trip.py port_requests_<barca>.json port_schedule_<barca>.json -
 
 | Argomento | Default | Descrizione |
 | :--- | :--- | :--- |
-| `requests` | `port_requests.json` | File JSON delle richieste iniziali |
-| `schedule` | `port_schedule.json` | File JSON dello schedule con `trip_recommendations` |
-| `-o`, `--output` | `port_requests_negotiated.json` | Percorso del file JSON generato in caso di modifiche |
+| `requests` | `port_requests_<barca>.json` | File JSON delle richieste iniziali |
+| `schedule` | `port_schedule_<barca>.json` | File JSON dello schedule con `trip_recommendations` |
+| `-o`, `--output` | `port_requests_negotiated_<barca>.json` | Percorso del file JSON generato in caso di modifiche |
 | `--auto` | disattivo | Abilita la scelta automatica secondo le soglie locali |
 | `--max-shift` | `2.0` | Spostamento orario massimo tollerato in ore (solo `--auto`) |
 | `--min-saving` | `0.05` | Risparmio minimo richiesto lato porto in EUR (solo `--auto`) |
