@@ -1,4 +1,4 @@
-# E-boat - Digital Twin Imbarcazione
+# E-boat - Digital Twin per la gestione di un'imbarcazione
 
 Modulo Python autonomo per la gestione lato armatore di un'imbarcazione elettrica integrata in una microgrid portuale. Permette di definire e validare richieste di ricarica/B2G, negoziare le finestre di uscita proposte dal porto (*Trip Advisor*) e verificare fisicamente gli schedule ricevuti tramite dashboard Streamlit o riga di comando.
 
@@ -8,8 +8,8 @@ Modulo Python autonomo per la gestione lato armatore di un'imbarcazione elettric
 
 ```text
 E-boat/
-├── app.py                   # Dashboard Streamlit single-boat (3 pagine)
-├── boat.py                  # Modello fisico (Boat, Trip, FSM, validazione, export JSON)
+├── app.py                   # Dashboard Streamlit single-boat
+├── boat.py                  # Modello fisico
 ├── simulate_schedule.py     # Caricamento richieste e simulazione fisica giornaliera
 ├── negotiate_trip.py        # CLI per la negoziazione Trip Advisor (interattiva / --auto)
 ├── github_sync.py           # Client opzionale per l'Exchange repository su GitHub
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 Il software funziona in due modalità equivalenti:
 
 - **Scambio file in locale:** caricamento e download manuale dei file JSON.
-- **Scambio tramite dashboard:** lettura e scrittura diretta sull'Exchange repository.
+- **Scambio remoto:** lettura e scrittura diretta sull'Exchange repository.
 
 Per abilitare l'integrazione GitHub, crea il file `.streamlit/secrets.toml` con questo contenuto:
 
